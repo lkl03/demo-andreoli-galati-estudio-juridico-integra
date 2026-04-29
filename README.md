@@ -1,2 +1,7 @@
-# demo-andreoli-galati-estudio-juridico-integra
-Demo web para Andreoli Galati Estudio Juridico Integral Inmobiliario — diseñada por eterlab.
+# Andreoli Galati Estudio Juridico Integral Inmobiliario
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
